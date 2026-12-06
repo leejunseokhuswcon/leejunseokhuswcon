@@ -12,8 +12,6 @@
 - **정지 판단** · 전면 주차의 정렬·접근·완료 상태를 분리했습니다. 새 카메라 프레임과 새 거리 측정값이 모두 들어올 때만 정지 조건을 갱신하며, 상태 전이 시나리오 8개를 단위 테스트로 확인했습니다. [PR #24](https://github.com/yumina0616/Hyper-AutoPark-Rover/pull/24) · [병합 코드 변경](https://github.com/yumina0616/Hyper-AutoPark-Rover/commit/ddc48cb0dd36536f07fa9aa7311d9d1aab52695a)
 - **주차 흐름 통합** · 비콘 탐색부터 마커 정렬·전면 주차까지 연결하고 장애물·센서 오류·시간 초과 시 중단하도록 구현했습니다. PR에 자동 테스트 결과와 실물 주행의 미검증 범위를 기록했습니다. [PR #27](https://github.com/yumina0616/Hyper-AutoPark-Rover/pull/27) · [병합 코드 변경](https://github.com/yumina0616/Hyper-AutoPark-Rover/commit/352a3d2b0f8abc63aa5a30f04f00ed2e21212b23)
 
-**Python · OpenCV · Arduino UNO Q**
-
 https://github.com/user-attachments/assets/63d4a7c1-523d-41b0-a645-7eec4c9d3fee
 
 
