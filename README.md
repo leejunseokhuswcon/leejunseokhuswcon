@@ -14,10 +14,6 @@
 
 **Python · OpenCV · Arduino UNO Q**
 
-**실물 로버 시연 · 19초**
-
-모형 주차장에서 로버가 ArUco 마커 앞에서 방향을 맞추고 전진하는 장면입니다.
-
 https://github.com/user-attachments/assets/63d4a7c1-523d-41b0-a645-7eec4c9d3fee
 
 
