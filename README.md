@@ -24,6 +24,23 @@ https://github.com/user-attachments/assets/63d4a7c1-523d-41b0-a645-7eec4c9d3fee
 
 [![ARISE 시작 화면과 소화기 탐색·진압·대피 미션](https://raw.githubusercontent.com/leejunseokhuswcon/ARISE/main/docs/images/arise-overview.jpg)](https://github.com/leejunseokhuswcon/ARISE)
 
+### 주워람 · 할인 정보 탐색 서비스
+
+음식점·카페·패션 브랜드의 할인과 프로모션을 한곳에 모아 보여주는 팀 프로젝트입니다.
+
+- **홈·행사 상세 UI** · 할인 카드와 상세 화면을 개선하고, 홈 랭킹에 마감 임박순과 할인율순 정렬을 추가했습니다.
+- **개발용 랭킹 미리보기** · 개발 환경에서 API에 연결할 수 없거나 조회 결과가 비어도, API 응답과 같은 형식의 모의 데이터로 랭킹 컴포넌트를 확인할 수 있게 했습니다.
+
+**Next.js · TypeScript** · [공개 웹 서비스](https://zupzup.site/) · [App Store](https://apps.apple.com/kr/app/%EC%A3%BC%EC%9B%8C%EB%9E%8C/id6835474086) · [공식 인스타그램 · 카드뉴스·릴스](https://www.instagram.com/zuworam/)
+
+<p>
+  <img width="42%" alt="주워람 서비스 소개 이미지, 홈과 카테고리 탐색" src="https://github.com/user-attachments/assets/f199155b-83cb-43ab-867d-db2b1f18cfd1" />
+  &nbsp;
+  <img width="42%" alt="주워람 서비스 소개 이미지, 오늘의 할인 랭킹과 할인 카드" src="https://github.com/user-attachments/assets/0bb83dfe-27c1-44fe-afc9-00b04ac8e68d" />
+</p>
+
+<sub>홈과 할인 랭킹을 소개하는 팀 Figma 이미지</sub>
+
 ### StayPet · AI 반려동물 라이프 시뮬레이션
 
 반려동물 사진으로 캐릭터를 생성하는 백엔드 PoC입니다. FastAPI와 워커가 요청 접수와 생성 처리를 나누고, 모의 생성기와 실제 생성기가 같은 API 계약을 사용합니다. 업로드와 생성 작업을 확인하는 테스트가 저장소에 있습니다.
